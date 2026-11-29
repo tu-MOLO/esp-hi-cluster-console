@@ -101,7 +101,7 @@ ESP-Hi Robot Dog Cluster Management System
 ## 目录结构
 
 ```
-Web_Cluster_Control_for_ESP_Hi-main/
+esp-hi-cluster-console/
 ├─ backend/                      # 后端代码
 │  ├─ app.py                     # Flask 主应用
 │  ├─ device_manager.py          # 设备管理模块
@@ -148,7 +148,7 @@ ESP_HI_Control.exe
 ```bash
 # 1. 克隆或下载项目
 git clone <repository-url>
-cd Web_Cluster_Control_for_ESP_Hi-main
+cd esp-hi-cluster-console
 
 # 2. 安装依赖
 pip install -r backend/requirements.txt
